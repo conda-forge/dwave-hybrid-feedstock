@@ -1,13 +1,13 @@
 {% set name = "dwave-hybrid" %}
-{% set version = "0.6.15" %}
+{% set version = "0.6.17" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: c834d4440fc5444a57bad55cef102a0a90892aca2b76dacd5c9152f387d81f74
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: a93a732afca7293ae2a2513de1a594a5297664bdaf8806880fb65d1c0f2f11b3
 
 build:
   noarch: python
